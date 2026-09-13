@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+
+:root {
+  --color-brand-primary: #fe6731;
+  --color-brand-secondary: #c1272d;
+  --color-brand-purple: #4a274b;
+  --color-brand-background: #210f37;
+  --color-brand-heading: #ffffff;
+  --color-brand-paragraph: #dddddd;
+}
+
+@layer components {
+  .primary-color {
+    background: linear-gradient(135deg, var(--color-brand-primary), #f4c542);
+  }
+
+  .secondary-color {
+    background: linear-gradient(135deg, var(--color-brand-secondary), #8f1f25);
+  }
+
+  .third-color {
+    background: linear-gradient(135deg, var(--color-brand-purple), #a077b9);
+  }
+
+  .site-header,
+  .site-footer {
+    background-color: var(--color-brand-background);
+    color: var(--color-brand-secondary);
+    padding-block: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  .heading {
+    color: var(--color-brand-heading);
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 2.75rem;
+    letter-spacing: -0.01em;
+  }
+
+  .paragraph {
+    color: var(--color-brand-paragraph);
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    font-weight: 400;
+  }
+
+  .btn-primary {
+    @apply bg-gradient-to-r from-orange-500 to-red-500 text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 hover:shadow-lg;
+  }
+
+  .btn-primary:hover {
+    @apply from-orange-600 to-red-600;
+  }
+
+  .btn-secondary {
+    @apply bg-[var(--color-brand-secondary)] text-white font-semibold py-3 px-6 rounded-md transition-all duration-300 shadow-md;
+  }
+
+  .btn-secondary:hover {
+    @apply bg-[#a32027] -translate-y-0.5 shadow-lg;
+  }
+}
